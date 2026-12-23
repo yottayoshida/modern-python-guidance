@@ -10,7 +10,7 @@ readme = "README.md"
 license = "Apache-2.0 OR MIT"
 requires-python = ">=3.11"
 authors = [
-    { name = "Iori Yoshida", email = "i.yoshida@raksul.com" },
+    { name = "Iori Yoshida" },
 ]
 keywords = ["python", "modernization", "ai", "coding-agent", "linter", "guidance"]
 classifiers = [
